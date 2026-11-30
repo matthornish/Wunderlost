@@ -19,7 +19,7 @@
   "private": true,
   "devDependencies": {
     "@fontsource-variable/figtree": "^5.3.0",
-    "lucide-static": "^1.76.0"
+    "lucide-static": "^1.81.0"
   },
   "repository": {
     "type": "git",
